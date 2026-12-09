@@ -7,6 +7,9 @@ import Content from "../components/Content";
 // Takkeside for feedback ved opsigelse (9/12-2026).
 // Knapperne i opsigelsesmailen linker hertil: /tak?grund=pris&k=<kunde-handle>
 // Svarene modtages med Netlify Forms (formularen "opsigelse-feedback").
+// To svar pr. kunde: "klik" sendes automatisk, når siden åbner (grunden er registreret),
+// og "uddybning" sendes, hvis kunden skriver en besked og trykker Send (opdaterer svaret).
+// Klikket sendes med JavaScript, så mailprogrammers link-scannere ikke registrerer falske svar.
 // Formularen er en del af den statiske HTML, så Netlify finder den ved deploy.
 
 const GRUNDE: Record<string, string> = {
@@ -94,7 +97,22 @@ const TakPage: React.FC = () => {
     const p = new URLSearchParams(window.location.search);
     const g = p.get("grund") || "";
     setGrund(GRUNDE[g] ? g : "");
-    setKunde((p.get("k") || "").slice(0, 64));
+    const k = (p.get("k") || "").slice(0, 64);
+    setKunde(k);
+    if (!GRUNDE[g]) return;
+    // Registrér grunden én gang pr. browser-session (ikke igen ved genindlæsning).
+    const flag = "tak-klik-" + g + "-" + k;
+    try {
+      if (sessionStorage.getItem(flag)) return;
+      sessionStorage.setItem(flag, "1");
+    } catch {
+      // sessionStorage kan være slået fra; så registreres klikket bare igen.
+    }
+    fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: encode({ "form-name": "opsigelse-feedback", type: "klik", grund: g, kunde: k, besked: "" }),
+    }).catch(() => undefined);
   }, []);
 
   const send = async (e: React.FormEvent) => {
@@ -104,7 +122,7 @@ const TakPage: React.FC = () => {
       const r = await fetch("/", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: encode({ "form-name": "opsigelse-feedback", grund, kunde, besked }),
+        body: encode({ "form-name": "opsigelse-feedback", type: "uddybning", grund, kunde, besked }),
       });
       setStatus(r.ok ? "sendt" : "fejl");
     } catch {
@@ -130,6 +148,7 @@ const TakPage: React.FC = () => {
               onSubmit={send}
             >
               <input type="hidden" name="form-name" value="opsigelse-feedback" />
+              <input type="hidden" name="type" value="uddybning" />
               <input type="hidden" name="grund" value={grund} />
               <input type="hidden" name="kunde" value={kunde} />
               <Skjult>
