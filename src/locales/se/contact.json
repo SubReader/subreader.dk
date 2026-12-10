@@ -1,0 +1,51 @@
+{
+  "seoTitle": "Kontakt",
+  "seoDescription": "Kontakta SubReader via telefon, sms eller e-post – om att bli kund, tekniska problem eller fel och brister.",
+  "heading": "Kontakt",
+  "lead": "Har du frågor om att bli kund, krånglar appen, eller har du hittat ett fel? Ring, skicka ett sms eller ett mejl – så återkommer vi så snart som möjligt.",
+  "topics": {
+    "heading": "Vad kan vi hjälpa till med?",
+    "items": [
+      {
+        "title": "Bli ny kund",
+        "text": "Abonnemang, pris, provperiod, familj, skola eller biograf."
+      },
+      {
+        "title": "Tekniska problem",
+        "text": "Appen fungerar inte, inloggning, ljud, röst eller undertexterna visas inte."
+      },
+      {
+        "title": "Fel och brister",
+        "text": "Felaktiga undertexter, en film som saknas eller förslag på förbättringar."
+      }
+    ]
+  },
+  "ways": {
+    "heading": "Kontakta oss",
+    "example": "Exempel",
+    "phone": {
+      "title": "Ring oss",
+      "text": "Tryck på knappen för att ringa från din mobil.",
+      "example": "»Jag vill bli kund hos er. Kan jag registrera mig online?«",
+      "button": "Ring"
+    },
+    "sms": {
+      "title": "Skicka ett sms",
+      "text": "Skriv din fråga via sms. Vi svarar via sms.",
+      "example": "»Jag hittar inte undertexterna till den nya Spider-Man-filmen på Netflix.«",
+      "button": "Skicka sms"
+    },
+    "mail": {
+      "title": "Skicka ett mejl",
+      "text": "Bifoga gärna en skärmbild av felet – eller skriv filmens titel och var du tittar på den.",
+      "example": "»Appen visar felet på den bifogade skärmbilden. Vad betyder det och vad gör jag?«",
+      "button": "Skicka mejl"
+    }
+  },
+  "faq": {
+    "heading": "Kanske finns svaret redan",
+    "text": "Se svar på de vanligaste frågorna om SubReader Plus, abonnemang, provperiod och röster.",
+    "button": "Till frågor och svar →"
+  },
+  "responseTime": "Vi försöker återkomma inom 24 timmar."
+}

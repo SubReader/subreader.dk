@@ -1,0 +1,51 @@
+{
+  "seoTitle": "Contact",
+  "seoDescription": "Contact SubReader by phone, text message or email – about becoming a customer, technical issues or errors and missing content.",
+  "heading": "Contact",
+  "lead": "Questions about becoming a customer, trouble with the app, or found an error? Call, send a text message or write an email – and we will get back to you as soon as possible.",
+  "topics": {
+    "heading": "How can we help?",
+    "items": [
+      {
+        "title": "Becoming a customer",
+        "text": "Subscription, price, free trial, family, school or cinema."
+      },
+      {
+        "title": "Technical issues",
+        "text": "The app does not work, signing in, sound, voice, or subtitles are not shown."
+      },
+      {
+        "title": "Errors and missing content",
+        "text": "Wrong subtitles, a missing film, or suggestions for improvements."
+      }
+    ]
+  },
+  "ways": {
+    "heading": "Contact us",
+    "example": "Example",
+    "phone": {
+      "title": "Call us",
+      "text": "Tap the button to call from your mobile.",
+      "example": "»I would like to become a customer. Can I sign up online?«",
+      "button": "Call"
+    },
+    "sms": {
+      "title": "Send a text message",
+      "text": "Text us your question. We will reply by text message.",
+      "example": "»I can’t find the subtitles for the new Spider-Man film on Netflix.«",
+      "button": "Send text"
+    },
+    "mail": {
+      "title": "Write an email",
+      "text": "Feel free to attach a screenshot of the error – or write the title of the film and where you are watching it.",
+      "example": "»The app shows the error in the attached screenshot. What does it mean, and what should I do?«",
+      "button": "Write email"
+    }
+  },
+  "faq": {
+    "heading": "The answer might already be here",
+    "text": "See answers to the most common questions about SubReader Plus, subscriptions, the free trial and voices.",
+    "button": "Go to questions and answers →"
+  },
+  "responseTime": "We aim to get back to you within 24 hours."
+}

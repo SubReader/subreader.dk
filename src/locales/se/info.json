@@ -3,12 +3,6 @@
     "titleTemplate": "Upplästa undertexter",
     "description": "Få upplästa undertexter på utländska filmer med SubReader på alla dina streamingtjänester idag!"
   },
-  "address": {
-    "street": "Mellemforts alle 6, 3th",
-    "city": "2300, København S"
-  },
-  "phone": { "content": "+45 60 14 35 51", "value": "+45 60 14 35 51" },
-  "cvr": "CVR: 42925667",
   "email": "kontakt@subreader.se",
   "socials": {
     "youtube": "https://www.youtube.com/channel/UCmIdYmdNJY5zFSLWFtSHwxQ",

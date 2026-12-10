@@ -33,6 +33,18 @@ const gaScripts = [
 
           // Optional but recommended: reduce/obfuscate ads data until consent
           gtag('set', 'ads_data_redaction', true);
+
+          // Tidligere givet samtykke (gemt af cookie-banneret) gælder med det samme
+          try {
+            if (localStorage.getItem('sr_cookie_consent') === 'all') {
+              gtag('consent', 'update', {
+                ad_storage: 'granted',
+                analytics_storage: 'granted',
+                ad_user_data: 'granted',
+                ad_personalization: 'granted'
+              });
+            }
+          } catch (e) {}
         `,
     }}
   />,
@@ -67,12 +79,7 @@ export const onRenderBody = ({ setHeadComponents }) => {
   if (process.env.NODE_ENV === "production") {
     return setHeadComponents([
       ...gaScripts,
-      <script
-        key="crazyegg"
-        type="text/javascript"
-        src="//script.crazyegg.com/pages/scripts/0101/9145.js"
-        async="async"
-      ></script>,
+      // Crazy Egg fjernet 7/12-2026 – erstattet af Mixpanel Session Replay (efter samtykke)
       reepay,
     ]);
   }

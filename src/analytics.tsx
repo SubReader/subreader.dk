@@ -2,6 +2,20 @@ import Analytics from "analytics";
 import segmentPlugin from "@analytics/segment";
 // import googleAnalytics from "@analytics/google-analytics";
 import { Token } from "./authentication";
+import { hasStatisticsConsent, replayProperties } from "./consent";
+
+// Tilføjer Mixpanel-replay-id til hændelser, så optagelser kan findes fra fx "Subscribe".
+const replayPlugin = {
+  name: "mixpanel-replay-id",
+  trackStart: ({ payload }: any) => ({
+    ...payload,
+    properties: { ...payload.properties, ...replayProperties() },
+  }),
+  pageStart: ({ payload }: any) => ({
+    ...payload,
+    properties: { ...payload.properties, ...replayProperties() },
+  }),
+};
 
 export const analytics = Analytics({
   app: "website",
@@ -9,9 +23,14 @@ export const analytics = Analytics({
     // googleAnalytics({
     //   trackingId: process.env.GATSBY_GOOGLE_TRACKINGID,
     // }),
-    segmentPlugin({
-      writeKey: process.env.GATSBY_ANALYTICS_WRITE_KEY,
-    }),
+    replayPlugin,
+    // Segment er slået fra, indtil brugeren har givet samtykke (se consent.ts og CookieBanner)
+    {
+      ...segmentPlugin({
+        writeKey: process.env.GATSBY_ANALYTICS_WRITE_KEY,
+      }),
+      enabled: hasStatisticsConsent(),
+    },
   ],
 });
 

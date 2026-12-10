@@ -8,6 +8,7 @@
     "city": "4180 Sorø"
   },
   "phone": { "content": "+45 55 55 99 95", "value": "+4555559995" },
+  "sms": { "content": "+45 55 55 88 85", "value": "+4555558885" },
   "cvr": "CVR: 42925667",
   "email": "kontakt@subreader.dk",
   "socials": {

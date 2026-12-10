@@ -1,0 +1,51 @@
+{
+  "seoTitle": "Contact",
+  "seoDescription": "Neem contact op met SubReader via telefoon, sms of e-mail – over klant worden, technische problemen of fouten en ontbrekende inhoud.",
+  "heading": "Contact",
+  "lead": "Vragen over klant worden, werkt de app niet goed, of heb je een fout gevonden? Bel, stuur een sms of een e-mail – dan nemen we zo snel mogelijk contact met je op.",
+  "topics": {
+    "heading": "Waarmee kunnen we helpen?",
+    "items": [
+      {
+        "title": "Klant worden",
+        "text": "Abonnement, prijs, proefperiode, gezin, school of bioscoop."
+      },
+      {
+        "title": "Technische problemen",
+        "text": "De app werkt niet, inloggen, geluid, stem, of de ondertitels worden niet getoond."
+      },
+      {
+        "title": "Fouten en ontbrekende inhoud",
+        "text": "Verkeerde ondertitels, een film die ontbreekt, of suggesties voor verbeteringen."
+      }
+    ]
+  },
+  "ways": {
+    "heading": "Neem contact op",
+    "example": "Voorbeeld",
+    "phone": {
+      "title": "Bel ons",
+      "text": "Tik op de knop om te bellen vanaf je mobiel.",
+      "example": "»Ik wil graag klant worden. Kan ik me online aanmelden?«",
+      "button": "Bellen"
+    },
+    "sms": {
+      "title": "Stuur een sms",
+      "text": "Stuur je vraag per sms. We antwoorden per sms.",
+      "example": "»Ik kan de ondertitels van de nieuwe Spider-Man-film op Netflix niet vinden.«",
+      "button": "Sms sturen"
+    },
+    "mail": {
+      "title": "Stuur een e-mail",
+      "text": "Voeg gerust een schermafbeelding van de fout toe – of schrijf de titel van de film en waar je hem bekijkt.",
+      "example": "»De app toont de fout op de bijgevoegde schermafbeelding. Wat betekent dat en wat moet ik doen?«",
+      "button": "E-mail sturen"
+    }
+  },
+  "faq": {
+    "heading": "Misschien staat het antwoord er al",
+    "text": "Bekijk antwoorden op de meest gestelde vragen over SubReader Plus, abonnementen, de proefperiode en stemmen.",
+    "button": "Naar veelgestelde vragen →"
+  },
+  "responseTime": "We proberen binnen 24 uur te reageren."
+}

@@ -6,6 +6,7 @@ import { Facebook, Instagram, Youtube } from "../../assets/icons/Socials/";
 import { Email, Phone } from "../../assets/icons/Contact/";
 import Content from "../../components/Content";
 import { useTranslation } from "react-i18next";
+import { openCookieSettings } from "../../consent";
 const Footer = styled.footer`
   background: var(--bg);
   padding: 3rem 1rem 1rem;
@@ -66,6 +67,20 @@ const CVR = styled.p`
   }
 `;
 
+const CookieSettingsButton = styled.button`
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: 1.5rem;
+  color: var(--p);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+  &:hover {
+    color: var(--altP);
+  }
+`;
+
 const SocialList = styled.ul`
   list-style: none;
   padding: 0;
@@ -117,7 +132,7 @@ const i18nArrOptions = {
 type I18nArray = string | TemplateStringsArray;
 
 const FooterComponent: React.FC = () => {
-  const { t } = useTranslation(["footer", "info"]);
+  const { t } = useTranslation(["footer", "info", "cookie"]);
   const quickLinks = t<I18nArray>("quickLinks", i18nArrOptions);
   return (
     <Footer>
@@ -155,7 +170,12 @@ const FooterComponent: React.FC = () => {
             <Phone /> {t("info:phone.content")}
           </LinkItem>
         </SocialList>
-        <CVR>{t("info:cvr")}</CVR>
+        <CVR>
+          {t("info:cvr")}
+          <CookieSettingsButton type="button" onClick={openCookieSettings}>
+            {t("cookie:settings")}
+          </CookieSettingsButton>
+        </CVR>
       </Content>
     </Footer>
   );
