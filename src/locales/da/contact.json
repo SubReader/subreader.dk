@@ -1,0 +1,42 @@
+{
+  "seoTitle": "Kontakt",
+  "seoDescription": "Kontakt SubReader på telefon, SMS eller mail – om at blive kunde, tekniske udfordringer eller fejl og mangler.",
+  "heading": "Kontakt",
+  "lead": "Har du spørgsmål om at blive kunde, driller appen, eller har du fundet en fejl? Ring, send en SMS eller skriv en mail – så vender vi tilbage hurtigst muligt.",
+  "topics": {
+    "heading": "Hvad kan vi hjælpe med?",
+    "items": [
+      { "title": "Blive ny kunde", "text": "Abonnement, pris, prøveperiode, familie, skole eller biograf." },
+      { "title": "Tekniske udfordringer", "text": "Appen virker ikke, log ind, lyd, stemme, eller undertekster vises ikke." },
+      { "title": "Fejl og mangler", "text": "Forkerte undertekster, en film der mangler, eller forslag til forbedringer." }
+    ]
+  },
+  "ways": {
+    "heading": "Kontakt os",
+    "example": "Eksempel",
+    "phone": {
+      "title": "Ring til os",
+      "text": "Tryk på knappen for at ringe op fra din mobil.",
+      "example": "»Jeg vil gerne være kunde hos jer. Kan jeg oprette mig online?«",
+      "button": "Ring op"
+    },
+    "sms": {
+      "title": "Send en SMS",
+      "text": "Skriv dit spørgsmål via SMS. Vi svarer tilbage på SMS.",
+      "example": "»Jeg kan ikke finde underteksterne til den nye Spider-Man-film på Netflix.«",
+      "button": "Send SMS"
+    },
+    "mail": {
+      "title": "Skriv en mail",
+      "text": "Vedhæft gerne et skærmbillede af fejlen – eller skriv filmens titel, og hvor du ser den.",
+      "example": "»Appen viser fejlen på det vedhæftede skærmbillede. Hvad betyder den, og hvad gør jeg?«",
+      "button": "Skriv mail"
+    }
+  },
+  "faq": {
+    "heading": "Måske findes svaret allerede",
+    "text": "Se svar på de mest almindelige spørgsmål om SubReader Plus, abonnement, prøveperiode og stemmer.",
+    "button": "Gå til spørgsmål og svar →"
+  },
+  "responseTime": "Vi forsøger at vende tilbage inden for 24 timer."
+}

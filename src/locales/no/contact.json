@@ -1,0 +1,51 @@
+{
+  "seoTitle": "Kontakt",
+  "seoDescription": "Kontakt SubReader på telefon, SMS eller e-post – om å bli kunde, tekniske utfordringer eller feil og mangler.",
+  "heading": "Kontakt",
+  "lead": "Har du spørsmål om å bli kunde, krøller appen seg, eller har du funnet en feil? Ring, send en SMS eller skriv en e-post – så kommer vi tilbake til deg så snart som mulig.",
+  "topics": {
+    "heading": "Hva kan vi hjelpe med?",
+    "items": [
+      {
+        "title": "Bli ny kunde",
+        "text": "Abonnement, pris, prøveperiode, familie, skole eller kino."
+      },
+      {
+        "title": "Tekniske utfordringer",
+        "text": "Appen virker ikke, innlogging, lyd, stemme, eller undertekstene vises ikke."
+      },
+      {
+        "title": "Feil og mangler",
+        "text": "Feil undertekster, en film som mangler, eller forslag til forbedringer."
+      }
+    ]
+  },
+  "ways": {
+    "heading": "Kontakt oss",
+    "example": "Eksempel",
+    "phone": {
+      "title": "Ring oss",
+      "text": "Trykk på knappen for å ringe fra mobilen din.",
+      "example": "»Jeg vil gjerne bli kunde hos dere. Kan jeg registrere meg på nett?«",
+      "button": "Ring"
+    },
+    "sms": {
+      "title": "Send en SMS",
+      "text": "Skriv spørsmålet ditt på SMS. Vi svarer tilbake på SMS.",
+      "example": "»Jeg finner ikke undertekstene til den nye Spider-Man-filmen på Netflix.«",
+      "button": "Send SMS"
+    },
+    "mail": {
+      "title": "Skriv en e-post",
+      "text": "Legg gjerne ved et skjermbilde av feilen – eller skriv filmens tittel og hvor du ser den.",
+      "example": "»Appen viser feilen på det vedlagte skjermbildet. Hva betyr den, og hva gjør jeg?«",
+      "button": "Skriv e-post"
+    }
+  },
+  "faq": {
+    "heading": "Kanskje finnes svaret allerede",
+    "text": "Se svar på de vanligste spørsmålene om SubReader Plus, abonnement, prøveperiode og stemmer.",
+    "button": "Gå til spørsmål og svar →"
+  },
+  "responseTime": "Vi prøver å komme tilbake til deg innen 24 timer."
+}
