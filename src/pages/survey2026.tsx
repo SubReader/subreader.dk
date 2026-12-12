@@ -35,6 +35,14 @@ const BRUGER = ["Ja", "Jeg har brugt det før", "Nej, ikke endnu"];
 
 const MAKS_SAVNER = 2;
 
+const STJERNER = [
+  "Meget utilfreds",
+  "Utilfreds",
+  "Hverken eller",
+  "Tilfreds",
+  "Meget tilfreds",
+];
+
 const ContentContainer = styled(Content)`
   background: #fff;
   max-width: initial;
@@ -126,6 +134,37 @@ const Mulighed = styled.label`
   }
 `;
 
+const StjerneRaekke = styled.div`
+  display: flex;
+  gap: 0.2rem;
+`;
+
+const Stjerne = styled.label<{ $fyldt: boolean }>`
+  position: relative;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 10px;
+  color: ${p => (p.$fyldt ? "#f5a623" : "#c3cad6")};
+  &:has(input:focus-visible) {
+    outline: 3px solid #9cc3ff;
+  }
+  input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+`;
+
 const Felt = styled.input`
   display: block;
   width: 100%;
@@ -170,6 +209,7 @@ const Skjult = styled.p`
 const SurveyPage: React.FC = () => {
   const [savner, setSavner] = useState<string[]>([]);
   const [tjenester, setTjenester] = useState<string[]>([]);
+  const [stjerner, setStjerner] = useState(0);
   const [kilde, setKilde] = useState("");
   const [status, setStatus] = useState<
     "" | "mangler" | "sender" | "sendt" | "fejl"
@@ -215,7 +255,7 @@ const SurveyPage: React.FC = () => {
       <SEO
         lang="da"
         title="Hvad savner du fra SubReader?"
-        description="Fem hurtige spørgsmål. Dit svar hjælper os med at gøre SubReader bedre."
+        description="Seks hurtige spørgsmål. Dit svar hjælper os med at gøre SubReader bedre."
       />
       <ContentContainer>
         <Article>
@@ -230,7 +270,7 @@ const SurveyPage: React.FC = () => {
               <Heading>Hvad savner du fra SubReader? 🎄</Heading>
               <p>
                 Vi har fået fornyet kræfter og vil gerne gøre SubReader bedre for
-                dig. Fem hurtige spørgsmål, under et minut.
+                dig. Seks hurtige spørgsmål, under et minut.
               </p>
               <form
                 name="survey2026"
@@ -247,8 +287,36 @@ const SurveyPage: React.FC = () => {
                   </label>
                 </Skjult>
 
+                <Gruppe>
+                  <Titel>1. Hvor tilfreds er du med SubReader?</Titel>
+                  <Hint>
+                    Giv 1 til 5 stjerner. Har du ikke prøvet SubReader, så spring
+                    over.
+                  </Hint>
+                  <StjerneRaekke>
+                    {STJERNER.map((tekst, i) => (
+                      <Stjerne key={tekst} $fyldt={i < stjerner}>
+                        <input
+                          type="radio"
+                          name="stjerner"
+                          value={i + 1}
+                          checked={stjerner === i + 1}
+                          onChange={() => setStjerner(i + 1)}
+                          aria-label={`${i + 1} ud af 5: ${tekst}`}
+                        />
+                        <span aria-hidden="true">★</span>
+                      </Stjerne>
+                    ))}
+                  </StjerneRaekke>
+                  {stjerner > 0 && (
+                    <Hint>
+                      {stjerner} ud af 5: {STJERNER[stjerner - 1]}
+                    </Hint>
+                  )}
+                </Gruppe>
+
                 <Gruppe id="savner">
-                  <Titel>1. Hvad savner du mest?</Titel>
+                  <Titel>2. Hvad savner du mest?</Titel>
                   <Hint>Vælg op til {MAKS_SAVNER}.</Hint>
                   <Valg>
                     {SAVNER.map(v => (
@@ -283,7 +351,7 @@ const SurveyPage: React.FC = () => {
                 </Gruppe>
 
                 <Gruppe>
-                  <Titel>2. Hvor ser du mest film og serier?</Titel>
+                  <Titel>3. Hvor ser du mest film og serier?</Titel>
                   <Hint>Vælg gerne flere.</Hint>
                   <Valg>
                     {TJENESTER.map(v => (
@@ -310,13 +378,13 @@ const SurveyPage: React.FC = () => {
 
                 <Gruppe as="div">
                   <FeltTitel htmlFor="titel">
-                    3. Hvilken film eller serie savner du med SubReader?
+                    4. Hvilken film eller serie savner du med SubReader?
                   </FeltTitel>
                   <Felt id="titel" name="titel" maxLength={300} />
                 </Gruppe>
 
                 <Gruppe>
-                  <Titel>4. Bruger du SubReader i dag?</Titel>
+                  <Titel>5. Bruger du SubReader i dag?</Titel>
                   <Hint>Vælg én.</Hint>
                   <Valg>
                     {BRUGER.map(v => (
@@ -330,7 +398,7 @@ const SurveyPage: React.FC = () => {
 
                 <Gruppe as="div">
                   <FeltTitel htmlFor="email">
-                    5. Må vi skrive til dig om dit svar?
+                    6. Må vi skrive til dig om dit svar?
                   </FeltTitel>
                   <Hint>
                     Det er frivilligt. Vi bruger kun din mail til at svare dig.{" "}
