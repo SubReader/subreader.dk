@@ -79,7 +79,7 @@ exports.createPages = async ({ actions }) => {
 };
 
 // Sider der ikke skal i Googles indeks (login, konto, betaling, tak- og testsider)
-const SITEMAP_UDELAD = /^\/(404|dev-404-page|account|sign-in|subscription|get-started|tak|survey2026|opsaetning-af-subreader-school)(\/|$)/;
+const SITEMAP_UDELAD = /^\/(404(\.html)?|dev-404-page|account|sign-in|subscription|get-started|tak|survey2026|opsaetning-af-subreader-school)(\/|$)/;
 
 exports.onPostBuild = async ({ graphql, reporter }) => {
   const res = await graphql(`{ allSitePage { nodes { path } } }`);
@@ -87,7 +87,7 @@ exports.onPostBuild = async ({ graphql, reporter }) => {
     reporter.warn("sitemap.xml: kunne ikke hente sider");
     return;
   }
-  const site = "https://www.subreader.dk";
+  const site = "https://subreader.dk";
   const paths = [...new Set(res.data.allSitePage.nodes.map((n) => n.path))]
     .filter((p) => !SITEMAP_UDELAD.test(p))
     .map((p) => (p.endsWith("/") ? p : `${p}/`))

@@ -16,7 +16,7 @@ const GuideIndex: React.FC = (): ReactElement => (
       lang="da"
     />
     <Helmet>
-      <link rel="canonical" href="https://www.subreader.dk/guide/" />
+      <link rel="canonical" href="https://subreader.dk/guide/" />
     </Helmet>
     <Layout>
       <ContentContainer>
