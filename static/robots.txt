@@ -4,4 +4,4 @@ Disallow: /account
 Disallow: /sign-in
 Disallow: /subscription
 
-Sitemap: https://www.subreader.dk/sitemap.xml
+Sitemap: https://subreader.dk/sitemap.xml

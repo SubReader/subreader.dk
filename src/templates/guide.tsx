@@ -8,7 +8,7 @@ import { guideBySlug } from "../guides/guides";
 
 // Én guide-side. Oprettes i gatsby-node.js for hver guide i src/guides/guides.ts.
 
-const SITE = "https://www.subreader.dk";
+const SITE = "https://subreader.dk";
 
 type Props = { pageContext: { slug: string } };
 
