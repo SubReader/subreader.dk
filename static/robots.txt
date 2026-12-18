@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /sign-in
+Disallow: /subscription
+
+Sitemap: https://www.subreader.dk/sitemap.xml
