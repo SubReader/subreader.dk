@@ -11,8 +11,12 @@ const GlobalStyle = createGlobalStyle`
   header{
     background:transparent !important;
   }
+  /* Menuknap på mobil: logo-blå ikon på mørk rund baggrund, så den kan ses både på billedet og på mørk baggrund (22/12-2026) */
   #open-icon{
-    fill:#000;
+    background: rgba(9, 18, 34, 0.7);
+    border-radius: 50%;
+    padding: 6px;
+    box-sizing: content-box;
   }
 `;
 
@@ -46,6 +50,11 @@ const Button = styled(ButtonLink).attrs({
 const HeroHeading = styled.h1`
   color: var(--altHeading);
   margin: 60px 0 0 0;
+  /* Mobil: logo-blå overskrift med skygge, så den kan læses oven på billedet (22/12-2026) */
+  @media (max-width: 959px) {
+    color: #00c8ff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7), 0 4px 24px rgba(0, 0, 0, 0.6);
+  }
   @media (max-width: 380px) {
     font-size: 10.5vw;
   }
@@ -138,6 +147,22 @@ const HeroContent = styled.div`
 const HeroImageContainer = styled.aside`
   flex-grow: 1;
   flex: 1;
+  position: relative;
+
+  /* Mørk overgang i bunden af billedet på mobil, bag overskriften (22/12-2026) */
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 65%;
+    background: linear-gradient(to bottom, rgba(9, 18, 34, 0) 0%, rgba(9, 18, 34, 0.75) 55%, #091222 100%);
+    pointer-events: none;
+    @media (min-width: 960px) {
+      display: none;
+    }
+  }
 
   @media (min-width: 1550px) {
     position: absolute;

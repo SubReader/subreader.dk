@@ -83,6 +83,7 @@ const OpsaetningSchool: React.FC = (): ReactElement => (
           <Heading>Opsætning af SubReader School</Heading>
           <Video>
             <iframe
+            referrerPolicy="strict-origin-when-cross-origin"
               src={"https://www.youtube.com/embed/V1IxELNO_fc"}
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
