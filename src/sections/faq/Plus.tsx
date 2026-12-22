@@ -4,6 +4,15 @@ import FaqListItem from "../../components/FaqListItem";
 import { Trans, withTranslation, WithTranslation } from "react-i18next";
 import { AvailablePlans, Plan } from "../../typings/plan";
 import { formatDiscount } from "../../components/SubscriptionItem";
+import { Link } from "gatsby";
+import { analytics } from "../../analytics";
+
+const trackTrialLink = async (): Promise<void> => {
+  analytics.track("Lead", {
+    reason: "FAQ Price Trial Link",
+    planID: null,
+  });
+};
 const Heading = styled.h2`
   margin: 0;
   font-weight: 300;
@@ -55,7 +64,17 @@ const Plus: React.FC<Props> = ({
           i18nKey="plus.q2.p1"
           t={t}
         />
-        <p>{t("plus.q2.p2")}</p>
+        <p>
+          {t("plus.q2.p2")}
+          {paymentOnWebsite && (
+            <>
+              {" "}
+              <Link onClick={trackTrialLink} to="/subscription/monthly/">
+                {t("plus.q2.trial-link")}
+              </Link>
+            </>
+          )}
+        </p>
       </FaqListItem>
       {paymentOnWebsite && (
         <>

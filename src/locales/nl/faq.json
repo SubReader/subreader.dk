@@ -131,7 +131,8 @@
     "q2": {
       "title": "Wat kost SubReader?",
       "p1": "Een maandabonnement van SubReader kost <strong>{{monthly}}/p.m.</strong>. Het geld voor het maandabonnement wordt één keer per maand afgeschreven. Een jaarabonnement kost slechts <strong>{{yearly}}/per jaar</strong> en daarmee bespaar je <strong>{{discount}}</strong>. Het geld voor het jaarabonnement wordt één keer per jaar afgeschreven. Je kan de verschillende abonnementsprijzen in de app of op de website vinden. SubReader abonnementen zijn niet bindend en kunnen altijd opgezegd worden.",
-      "p2": "Als nieuwe gebruiker ontvang je altijd een gratis proefperiode van 14 dagen. De proefperiode is vrijblijvend en kan, net als het abonnement, altijd worden opgezegd."
+      "p2": "Als nieuwe gebruiker ontvang je altijd een gratis proefperiode van 14 dagen. De proefperiode is vrijblijvend en kan, net als het abonnement, altijd worden opgezegd.",
+      "trial-link": "Start hier je gratis proefperiode."
     },
     "q3": {
       "title": "Hoe koop ik een SubReader Plus abonnement?",

@@ -125,7 +125,8 @@
     "q2": {
       "title": "Hvad koster SubReader Plus?",
       "p1": "Et månedligt SubReader Plus abonnement koster <strong>{{monthly}}/md</strong>. Det månedlige abonnement bliver trukket én gang i måneden. Et årlig abonnement koster kun <strong>{{yearly}}/året</strong> og du sparer dermed <strong>{{discount}}</strong>. Den årlige SubReader pris betales kun én gang om året. Du kan se de forskellige SubReader priser inde i appen eller på hjemmesiden. Der er ingen binding på SubReader abonnementer og de kan altid opsiges.",
-      "p2": "Man får altid en 14 dage gratis prøveperiode når man opretter en ny bruger på SubReader. Prøveperioden er uden binding og kan ligesom sit abonnement altid opsiges."
+      "p2": "Man får altid en 14 dage gratis prøveperiode når man opretter en ny bruger på SubReader. Prøveperioden er uden binding og kan ligesom sit abonnement altid opsiges.",
+      "trial-link": "Start din gratis prøveperiode her."
     },
     "q3": {
       "title": "Hvordan får jeg et SubReader abonnement?",
