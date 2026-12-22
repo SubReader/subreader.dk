@@ -163,6 +163,7 @@ const VideoModalComponent = ({
                 onClick={() => setIsModalOpen(false)}
               ></ExitButton>
               <iframe
+            referrerPolicy="strict-origin-when-cross-origin"
                 ref={videoRef}
                 src={src}
                 frameBorder="0"

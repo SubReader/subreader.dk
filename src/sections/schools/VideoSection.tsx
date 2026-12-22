@@ -135,6 +135,7 @@ const VideoSection: React.FC = () => {
       <Heading>{t("videoSection.heading")}</Heading>
       <Video>
         <iframe
+            referrerPolicy="strict-origin-when-cross-origin"
           src={t("videoSection.videoUrl")}
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

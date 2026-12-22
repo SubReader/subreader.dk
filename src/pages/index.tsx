@@ -23,7 +23,7 @@ const IndexPage: React.FC<WithTranslation> = ({ t, i18n }) => {
     <>
       <SEO title={t("seoTitle")} />
       <Layout
-        headerProps={{ menuButtonColor: "#000", altHeader: !paymentOnWebsite }}
+        headerProps={{ menuButtonColor: "#00c8ff", altHeader: !paymentOnWebsite }}
       >
         <Hero />
         <WorksWith />

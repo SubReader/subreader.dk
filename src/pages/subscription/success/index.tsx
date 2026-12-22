@@ -173,6 +173,7 @@ const SuccessPage: React.FC = () => {
           </LottieContainer>
           <Video>
             <iframe
+            referrerPolicy="strict-origin-when-cross-origin"
               src={t("success.video-src")}
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

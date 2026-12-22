@@ -109,6 +109,7 @@ const VideoSection = (): ReactElement => {
         {videoes.map((src, i) => (
           <Video key={src + i}>
             <iframe
+            referrerPolicy="strict-origin-when-cross-origin"
               src={src}
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
