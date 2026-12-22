@@ -131,7 +131,8 @@
     "q2": {
       "title": "How much does SubReader Plus cost?",
       "p1": "A monthly SubReader Plus subscription costs <strong>{{monthly}}/monthly</strong>. The monthly subscription is deducted once a month. An annual subscription costs only <strong>{{yearly}}/annually</strong> saving you <strong>{{discount}}</strong>.The annual SubReader price is paid only once a year. You can see the different SubReader prices inside the app or on the website. There is no binding on SubReader subscriptions and they can always be terminated.",
-      "p2": "You always get a 14 day free trial when you create a new user on SubReader. The trial period is without obligation and, like its subscription, can always be terminated."
+      "p2": "You always get a 14 day free trial when you create a new user on SubReader. The trial period is without obligation and, like its subscription, can always be terminated.",
+      "trial-link": "Start your free trial here."
     },
     "q3": {
       "title": "How do I get a SubReader subscription?",

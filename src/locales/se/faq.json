@@ -129,7 +129,8 @@
     "q2": {
       "title": "Vad kostar SubReader Plus?",
       "p1": "Ett månadsabonnemang kostar <strong>{{monthly}}/månaden</strong>.  Månadsabonnemanget drar pengar från ditt konto en gång i månaden. Ett årligt abonnemang kostar bara <strong>{{yearly}}/året</strong> och därmed sparar du upp till <strong>{{discount}}</strong>. Det årliga SubReader Plus abonnemanget betalas bara en gång om året. Du kan se de olika SubReader priserna inne i appen eller på hemsidan. Det är ingen bindningstid på SubReader abonnemangen så därför kan de alltid avslutasinnan en ny betalningsperiod börjar.",
-      "p2": "Man får alltid 14 dagars gratis provperiod när man skapar en ny användare hos SubReader. abonnemanget kan alltid avslutas i provperioden och har därmed ingen bindningstid. Om du avslutar innan 14dagar gäller din provperiod fortfarande tills perioden utlöper."
+      "p2": "Man får alltid 14 dagars gratis provperiod när man skapar en ny användare hos SubReader. abonnemanget kan alltid avslutas i provperioden och har därmed ingen bindningstid. Om du avslutar innan 14dagar gäller din provperiod fortfarande tills perioden utlöper.",
+      "trial-link": "Starta din gratis provperiod här."
     },
     "q3": {
       "title": "Hur får jag ett SubReader Plus abonnemang?",
