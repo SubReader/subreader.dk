@@ -23,6 +23,13 @@ const Heading = styled.h2`
     font-size: 0.5em;
   }
 `;
+const Lead = styled.p`
+  max-width: 900px;
+  margin: 10px auto 2rem;
+  text-align: center;
+  color: var(--altP);
+  font-size: 1rem;
+`;
 const MondayIframe = styled.iframe`
   height: 1000px;
   flex: 1;
@@ -45,10 +52,8 @@ const SubReaderAmbassadoer: React.FC = (): ReactElement => {
       <Layout>
         <ContentContainer>
           <Section>
-            <Heading as="h1">
-              {t("header")}
-              <span>{t("span")}</span>
-            </Heading>
+            <Heading as="h1">{t("header")}</Heading>
+            <Lead>{t("span")}</Lead>
             <Container>
               <MondayIframe src={t("src")} />
             </Container>

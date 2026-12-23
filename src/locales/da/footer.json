@@ -6,6 +6,18 @@
       "title": "Hurtige Links",
       "links": [
         {
+          "content": "Guides om oplæste undertekster",
+          "href": "/guide/"
+        },
+        {
+          "content": "Biografer med SubReader",
+          "href": "/cinemas"
+        },
+        {
+          "content": "Spørgsmål og svar",
+          "href": "/faq"
+        },
+        {
           "content": "Vilkår og betingelser",
           "href": "/terms"
         },
