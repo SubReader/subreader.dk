@@ -50,12 +50,28 @@ function SEO({ description, lang, meta, title, titleTemplate }) {
           content: `website`,
         },
         {
-          name: `twitter:card`,
-          content: `summary`,
+          property: `og:image`,
+          content: `https://subreader.dk/og-image.jpg`,
         },
         {
-          name: `twitter:creator`,
-          content: site.siteMetadata.author,
+          property: `og:image:width`,
+          content: `1200`,
+        },
+        {
+          property: `og:image:height`,
+          content: `630`,
+        },
+        {
+          property: `og:image:alt`,
+          content: `SubReader – oplæste undertekster på udenlandske film`,
+        },
+        {
+          name: `twitter:card`,
+          content: `summary_large_image`,
+        },
+        {
+          name: `twitter:image`,
+          content: `https://subreader.dk/og-image.jpg`,
         },
         {
           name: `twitter:title`,

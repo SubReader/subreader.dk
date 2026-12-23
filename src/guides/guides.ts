@@ -528,7 +528,7 @@ export const guides: Guide[] = [
         a: "Ja. Med SubReader School kan elever få underteksterne læst op på undervisningsfilm. Skolen kan kontakte Vitec MV, som står for licenser og opsætning.",
       },
     ],
-    related: ["film-for-ordblinde", "app-til-oplaesning-af-tekst", "oplaeste-undertekster"],
+    related: ["gratis-hjaelpemidler-til-ordblinde", "app-til-oplaesning-af-tekst", "oplaeste-undertekster"],
   },
   {
     slug: "app-til-oplaesning-af-tekst",
@@ -665,6 +665,83 @@ export const guides: Guide[] = [
       },
     ],
     related: ["biograf-med-oplaeste-undertekster", "film-for-ordblinde", "app-til-oplaesning-af-tekst"],
+  },
+  {
+    slug: "gratis-hjaelpemidler-til-ordblinde",
+    title: "Gratis hjælpemidler til ordblinde – på telefon, computer og til film",
+    seoTitle: "Gratis hjælpemidler til ordblinde",
+    description:
+      "Overblik over gratis hjælpemidler til ordblinde: oplæsning og diktering i telefonen og på computeren, lydbøger og oplæste undertekster på film.",
+    teaser: "De gratis værktøjer, der læser op, skriver for dig og gør film og bøger lettere – samlet ét sted.",
+    lead:
+      "Mange hjælpemidler til ordblinde koster ingenting. Nogle er allerede gemt i din telefon og computer, andre kan du få gennem biblioteket, skolen eller uddannelsen. Her er et overblik over de vigtigste – fra sms og lektier til lydbøger og film.",
+    sections: [
+      {
+        heading: "Oplæsning i telefonen",
+        paragraphs: [
+          "Både iPhone og Android kan gratis læse tekst højt – fx sms'er, mails, hjemmesider og artikler. Funktionen er indbygget og skal bare slås til.",
+        ],
+        list: [
+          "iPhone og iPad: Indstillinger › Tilgængelighed › Oplæst indhold. Slå Oplæs markering og Oplæs skærm til.",
+          "Android: Under Hjælpefunktioner i indstillingerne findes en oplæsningsfunktion (Select to Speak), hvor du trykker på den tekst, du vil have læst op.",
+          "Vælg en dansk stemme, så teksten bliver læst op på dansk.",
+        ],
+      },
+      {
+        heading: "Diktering: tal i stedet for at skrive",
+        paragraphs: [
+          "Synes du, det er svært at stave, kan du tale i stedet for at skrive. Tryk på mikrofonen på telefonens tastatur, og sig det, du vil skrive. Det virker i sms'er, mails, noter og søgefelter – også på dansk.",
+          "På computeren findes der også diktering: I Windows kan du trykke Windows-tasten + H, og på Mac kan du slå diktering til under tastaturindstillingerne.",
+        ],
+      },
+      {
+        heading: "Oplæsning på computeren",
+        paragraphs: [
+          "Mange programmer, du allerede har, kan læse tekst højt:",
+        ],
+        list: [
+          "Microsoft Word: Under fanen Gennemse finder du Læs højt, og under Vis finder du Fordybende læser, der også kan læse op.",
+          "Microsoft Edge: Højreklik på en hjemmeside, og vælg Læs højt.",
+          "Mac: Markér en tekst, højreklik, og vælg Tale › Start oplæsning.",
+        ],
+      },
+      {
+        heading: "Lydbøger og e-bøger gennem biblioteket",
+        paragraphs: [
+          "Med et lånerkort til biblioteket kan du gratis låne lydbøger og e-bøger på eReolen. Mange bøger findes både som lydbog og som tekst, så du kan lytte og læse med på samme tid.",
+          "Er du ordblind, kan du også blive medlem af Nota, Danmarks bibliotek for mennesker med læsevanskeligheder. Her kan du låne lydbøger og bøger med oplæsning – også fagbøger og skolebøger.",
+        ],
+      },
+      {
+        heading: "Hjælp gennem skolen og uddannelsen",
+        paragraphs: [
+          "Mange skoler giver ordblinde elever adgang til programmer, der læser op og hjælper med stavningen. Spørg din lærer eller skolens ordblindevejleder, hvad skolen tilbyder.",
+          "Tager du en ungdomsuddannelse eller en videregående uddannelse, kan du søge specialpædagogisk støtte (SPS) gennem din uddannelse. Det kan fx give adgang til it-hjælpemidler og studiestøtte, uden at du selv skal betale.",
+        ],
+      },
+      {
+        heading: "Oplæste undertekster på film",
+        paragraphs: [
+          "Telefonens oplæsning kan ikke følge med underteksterne på en film, fordi de står på tv- eller biografskærmen og skifter hvert par sekunder. Det klarer SubReader: Appen lytter med, finder selv ud af, hvor langt du er i filmen, og læser de danske undertekster højt i dine høretelefoner.",
+          "I biografer med SubReader er det gratis: Du henter appen gratis, opretter en gratis bruger og kan få læst underteksterne op på alle film med danske undertekster i de sale, hvor biografen har SubReader.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Hvilke hjælpemidler til ordblinde er gratis?",
+        a: "Oplæsning og diktering i telefonen og på computeren er gratis og indbygget. Lydbøger kan lånes gratis på biblioteket og hos Nota, og oplæste undertekster i biografer med SubReader er gratis.",
+      },
+      {
+        q: "Kan min telefon læse tekst op på dansk?",
+        a: "Ja. Både iPhone og Android har indbygget oplæsning, hvor du kan vælge en dansk stemme. Slå den til under tilgængelighed eller hjælpefunktioner i indstillingerne.",
+      },
+      {
+        q: "Hvordan får jeg underteksterne læst op på film?",
+        a: "Med SubReader. Appen læser de danske undertekster højt, mens du ser filmen. I biografer med SubReader er det gratis, og på streamingtjenester kan nye brugere prøve gratis i en prøveperiode uden binding.",
+      },
+    ],
+    related: ["app-til-ordblinde", "app-til-oplaesning-af-tekst", "gratis-oplaesning-i-biografen"],
   },
 ];
 
