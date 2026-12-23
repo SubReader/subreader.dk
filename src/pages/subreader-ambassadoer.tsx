@@ -38,11 +38,14 @@ const SubReaderAmbassadoer: React.FC = (): ReactElement => {
   const { t } = useTranslation("subreader-ambassadoer");
   return (
     <>
-      <SEO title="SubReader Ambassadør" />
+      <SEO
+        title="SubReader Ambassadør"
+        description="Underviser eller ordblindevejleder? Bliv SubReader Ambassadør og få SubReader Plus gratis, så du kan vise oplæste undertekster frem for dine elever."
+      />
       <Layout>
         <ContentContainer>
           <Section>
-            <Heading>
+            <Heading as="h1">
               {t("header")}
               <span>{t("span")}</span>
             </Heading>

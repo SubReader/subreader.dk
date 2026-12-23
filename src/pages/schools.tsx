@@ -20,7 +20,10 @@ const Schools: React.FC = () => {
 
   return (
     <>
-      <SEO title="SubReader School" />
+      <SEO
+        title="SubReader School"
+        description={i18n.language === "da" ? "SubReader School læser underteksterne op på undervisningsfilm fra MitCFU og Filmcentralen, så ordblinde og svagtlæsende elever kan følge med i undervisningen." : undefined}
+      />
       <Layout headerProps={{ altHeader: !paymentOnWebsite }}>
         <ContentContainer>
           <VideoSection />

@@ -132,7 +132,7 @@ const VideoSection: React.FC = () => {
 
   return (
     <Section>
-      <Heading>{t("videoSection.heading")}</Heading>
+      <Heading as="h1">{t("videoSection.heading")}</Heading>
       <Video>
         <iframe
             referrerPolicy="strict-origin-when-cross-origin"

@@ -33,6 +33,12 @@ const Article = styled.article`
   }
 `;
 
+const PageTitle = styled.h1`
+  color: var(--primaryHeading);
+  font-size: 2rem;
+  margin: 0 0 1rem 0;
+`;
+
 const ContentContainer = styled(Content)`
   background: #fff;
   max-width: initial;
@@ -81,6 +87,7 @@ const FAQ: React.FC = (): ReactElement => {
       <Layout headerProps={{ altHeader: !paymentOnWebsite }}>
         <ContentContainer>
           <Article>
+            <PageTitle>{t("title")}</PageTitle>
             <Plus
               {...data}
               paymentOnWebsite={paymentOnWebsite}

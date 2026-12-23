@@ -17,7 +17,7 @@ const Cinemas: React.FC<WithTranslation> = ({ t, i18n }) => {
 
   return (
     <>
-      <SEO title={t("seoTitle")} />
+      <SEO title={t("seoTitle")} description={["da", "en"].includes(i18n.language) ? t("seoDescription") : undefined} />
       <Layout headerProps={{ altHeader: !paymentOnWebsite }}>
         <ContentContainer>
           <CinemaMap />

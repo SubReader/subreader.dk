@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet";
 import { useStaticQuery, graphql } from "gatsby";
 import { useTranslation } from "react-i18next";
 
-function SEO({ description, lang, meta, title }) {
+function SEO({ description, lang, meta, title, titleTemplate }) {
   const { t } = useTranslation("info");
   const { site } = useStaticQuery(
     graphql`
@@ -27,7 +27,7 @@ function SEO({ description, lang, meta, title }) {
         lang,
       }}
       title={title}
-      titleTemplate={`%s | ${t("seo.titleTemplate")}`}
+      titleTemplate={titleTemplate || `%s | ${t("seo.titleTemplate")}`}
       meta={[
         {
           name: `description`,
@@ -81,6 +81,7 @@ SEO.propTypes = {
   lang: PropTypes.string,
   meta: PropTypes.arrayOf(PropTypes.object),
   title: PropTypes.string.isRequired,
+  titleTemplate: PropTypes.string,
 };
 
 export default SEO;

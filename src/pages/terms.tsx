@@ -55,11 +55,11 @@ const Terms: React.FC<WithTranslation> = ({ t, i18n }) => {
 
   return (
     <>
-      <SEO title={t("seoTitle")} />
+      <SEO title={t("seoTitle")} description={t("seoDescription")} />
       <Layout headerProps={{ altHeader: !paymentOnWebsite }}>
         <ContentContainer>
           <Article>
-            <Heading>{t("title")}</Heading>
+            <Heading as="h1">{t("title")}</Heading>
             <h4>{t("1.heading")}</h4>
             <p>
               {t("1.p1", {

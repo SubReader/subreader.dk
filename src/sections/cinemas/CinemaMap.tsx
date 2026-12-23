@@ -109,7 +109,7 @@ const CinemaMap: React.FC = (): ReactElement => {
 
   return (
     <Section>
-      <Heading>{t("cinema.heading")}</Heading>
+      <Heading as="h1">{t("cinema.heading")}</Heading>
       <MapArticle>
         <GoogleMapReact {...defaultProps} center={center}>
           {data &&
