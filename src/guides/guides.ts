@@ -7,6 +7,7 @@ export type GuideFaq = { q: string; a: string };
 export type Guide = {
   slug: string;
   title: string; // <h1> og sidetitel
+  seoTitle?: string; // kortere titel til Google (højst ca. 50 tegn), når title er lang
   description: string; // meta description, ca. 150 tegn
   teaser: string; // tekst på oversigtssiden
   lead: string;
@@ -19,6 +20,7 @@ export const guides: Guide[] = [
   {
     slug: "oplaeste-undertekster",
     title: "Oplæste undertekster: Sådan får du underteksterne læst højt",
+    seoTitle: "Oplæste undertekster – sådan virker det",
     description:
       "Hvad er oplæste undertekster, og hvordan virker de? Læs hvordan SubReader læser underteksterne højt på film og serier – derhjemme, i skolen og i biografen.",
     teaser: "Hvad oplæsning af undertekster er, hvem det hjælper, og hvordan det virker i praksis.",
@@ -143,6 +145,7 @@ export const guides: Guide[] = [
   {
     slug: "undertekster-svagsynede-aeldre",
     title: "Undertekster når synet svigter – for svagsynede og ældre",
+    seoTitle: "Undertekster for svagsynede og ældre",
     description:
       "Er underteksterne for små eller for hurtige? Se gode råd til svagsynede og ældre, og hvordan oplæste undertekster gør det muligt at følge med igen.",
     teaser: "Når teksten er for lille eller for hurtig: råd til svagsynede og ældre seere.",
@@ -196,6 +199,7 @@ export const guides: Guide[] = [
   {
     slug: "streaming-med-danske-undertekster",
     title: "Streaming med danske undertekster – og sådan får du dem læst op",
+    seoTitle: "Streaming med danske undertekster læst op",
     description:
       "Netflix, Viaplay, Disney+, HBO Max og DR TV har danske undertekster på udenlandske film og serier. Se hvordan du slår dem til og får dem læst højt.",
     teaser: "Danske undertekster på Netflix, Viaplay, Disney+, HBO Max og DR TV – og oplæsning.",
@@ -303,7 +307,7 @@ export const guides: Guide[] = [
         a: "Det virker på film med danske undertekster i biografer, der har SubReader installeret i salen.",
       },
     ],
-    related: ["oplaeste-undertekster", "film-for-ordblinde", "boern-og-undertekster"],
+    related: ["gratis-oplaesning-i-biografen", "oplaeste-undertekster", "film-for-ordblinde"],
   },
   {
     slug: "boern-og-undertekster",
@@ -355,6 +359,312 @@ export const guides: Guide[] = [
       },
     ],
     related: ["film-for-ordblinde", "oplaeste-undertekster", "biograf-med-oplaeste-undertekster"],
+  },
+  {
+    slug: "undertekster-disney-plus",
+    title: "Undertekster på Disney+ – og sådan får du dem læst op",
+    seoTitle: "Undertekster på Disney+ læst op",
+    description:
+      "Sådan slår du danske undertekster til på Disney+, og sådan får du dem læst højt med SubReader – til børn, ordblinde og alle, der har svært ved at nå at læse.",
+    teaser: "Slå danske undertekster til på Disney+ – og få dem læst højt, mens du ser.",
+    lead:
+      "Disney+ har mange film og serier med danske undertekster – fra Marvel og Star Wars til dokumentarer og serier for voksne. Her kan du se, hvordan du slår underteksterne til, og hvordan du får dem læst op, hvis du ikke kan nå at læse dem.",
+    sections: [
+      {
+        heading: "Sådan slår du danske undertekster til på Disney+",
+        paragraphs: [
+          "Start filmen eller serien, og find ikonet for lyd og undertekster i afspilleren – på de fleste enheder ligner det en lille firkant eller en taleboble øverst eller nederst på skærmen.",
+          "Vælg Dansk under Undertekster. Disney+ husker normalt dit valg, så næste afsnit også starter med danske undertekster.",
+        ],
+        list: [
+          "På tv: Tryk op eller ned på fjernbetjeningen, mens filmen kører, og vælg ikonet for lyd og undertekster.",
+          "På computer: Før musen hen over billedet, og klik på ikonet øverst til højre.",
+          "På telefon og tablet: Tryk på skærmen, og vælg ikonet øverst til højre.",
+        ],
+      },
+      {
+        heading: "Dansk tale eller undertekster?",
+        paragraphs: [
+          "Mange af Disneys og Pixars tegnefilm har dansk tale, og så er der ingen undertekster at læse. Men de fleste realfilm, Marvel-film, Star Wars-serier og dokumentarer har kun originalsproget med danske undertekster.",
+          "Det er her, mange børn, ordblinde og svagsynede falder fra, fordi teksten forsvinder, før man har nået at læse den.",
+        ],
+      },
+      {
+        heading: "Få underteksterne på Disney+ læst op",
+        paragraphs: [
+          "Med SubReader bliver de danske undertekster læst højt i dine høretelefoner, mens filmen kører på Disney+. Du ser filmen på dit tv, din computer eller din tablet som normalt – SubReader er på din telefon eller iPad.",
+          "Du søger filmen frem i appen og starter den på Disney+. Appen lytter med i et par sekunder og finder selv ud af, hvor langt du er i filmen. Derefter følger oplæsningen med automatisk – også hvis du spoler eller holder pause.",
+          "Oplæsning på Disney+ kræver et SubReader Plus-abonnement. Nye brugere får altid en gratis prøveperiode uden binding.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Skal SubReader installeres på mit tv?",
+        a: "Nej. SubReader skal kun være på din telefon eller iPad. Filmen ser du på Disney+ på den skærm, du plejer.",
+      },
+      {
+        q: "Virker oplæsningen på alle film på Disney+?",
+        a: "Oplæsningen virker på film og serier, der har danske undertekster. Har en film kun dansk tale, er der ingen undertekster at læse op.",
+      },
+      {
+        q: "Kan flere i familien bruge det?",
+        a: "Ja. Et SubReader Plus-abonnement kan bruges af op til 5 familiemedlemmer på hver deres enhed.",
+      },
+    ],
+    related: ["boern-og-undertekster", "streaming-med-danske-undertekster", "oplaeste-undertekster"],
+  },
+  {
+    slug: "undertekster-paa-tv",
+    title: "Sådan får du undertekster på tv – TV3, Viaplay og streaming",
+    seoTitle: "Undertekster på tv: TV3, Viaplay og streaming",
+    description:
+      "Hvordan får man undertekster på tv? Se hvordan du slår danske undertekster til på TV3, Viaplay og andre streamingtjenester – og får dem læst højt med SubReader.",
+    teaser: "Slå undertekster til på tv, TV3 og Viaplay – og få dem læst op.",
+    lead:
+      "Undertekster slås til forskellige steder, alt efter om du ser almindeligt tv eller streamer. Her er en enkel gennemgang – og en løsning, hvis du har svært ved at nå at læse teksten.",
+    sections: [
+      {
+        heading: "Undertekster på almindeligt tv",
+        paragraphs: [
+          "Udenlandske programmer på de danske kanaler sendes normalt med danske undertekster, som står direkte i billedet. Dem behøver du ikke slå til.",
+          "Nogle kanaler sender også undertekster til danske programmer for døve og hørehæmmede. De slås til i tv'ets eller tv-boksens menu – ofte under Undertekster, Tekst-tv eller tasten SUB/TXT på fjernbetjeningen. Hvor præcis det står, afhænger af dit tv og din tv-udbyder.",
+        ],
+      },
+      {
+        heading: "Undertekster på TV3 og Viaplay",
+        paragraphs: [
+          "Mange af TV3's programmer og serier kan også ses på Viaplay. Når du streamer på Viaplay, slår du underteksterne til i afspilleren:",
+        ],
+        list: [
+          "Start programmet eller filmen.",
+          "Find ikonet for lyd og undertekster (ofte en taleboble) i afspilleren.",
+          "Vælg Dansk under Undertekster.",
+        ],
+      },
+      {
+        heading: "Undertekster på Netflix, HBO Max og Disney+",
+        paragraphs: [
+          "Det foregår på næsten samme måde hos de andre streamingtjenester: Start filmen, åbn menuen for lyd og undertekster i afspilleren, og vælg Dansk. Tjenesterne husker som regel dit valg til næste gang.",
+        ],
+      },
+      {
+        heading: "Når teksten går for hurtigt: få den læst op",
+        paragraphs: [
+          "Har du svært ved at nå at læse underteksterne – fordi du er ordblind, ser dårligt eller bare synes, teksten forsvinder for hurtigt – kan du få dem læst højt med SubReader.",
+          "SubReader er en app til iPhone og Android. Du ser filmen eller serien på Viaplay, Netflix, Disney+ eller HBO Max på dit tv som normalt, og telefonen læser de danske undertekster op i dine høretelefoner. Oplæsningen følger automatisk med, også hvis du spoler eller holder pause.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Hvorfor kan jeg ikke finde underteksterne?",
+        a: "Ikke alle programmer har undertekster på alle sprog. Tjek menuen for lyd og undertekster i afspilleren – står Dansk ikke på listen, har programmet ikke danske undertekster.",
+      },
+      {
+        q: "Kan SubReader læse undertekster op på Viaplay?",
+        a: "Ja. Med SubReader Plus kan du få oplæst de danske undertekster på film og serier på Viaplay, Netflix, Disney+ og HBO Max.",
+      },
+      {
+        q: "Skal appen være på mit tv?",
+        a: "Nej. SubReader skal kun være på din telefon eller iPad. Filmen ser du på det tv, du plejer.",
+      },
+    ],
+    related: ["streaming-med-danske-undertekster", "undertekster-svagsynede-aeldre", "oplaeste-undertekster"],
+  },
+  {
+    slug: "app-til-ordblinde",
+    title: "App til ordblinde: få undertekster læst højt",
+    description:
+      "Leder du efter en app til ordblinde? SubReader læser underteksterne højt på film og serier – derhjemme, i skolen og i biografen. Se hvordan det virker.",
+    teaser: "En app, der læser underteksterne op på film og serier – for ordblinde børn og voksne.",
+    lead:
+      "Der findes mange gode apps til ordblinde – til at læse tekster, skrive og lave lektier. Men film og serier med undertekster bliver ofte glemt. SubReader er lavet til netop det: at læse underteksterne højt, så du kan følge med som alle andre.",
+    sections: [
+      {
+        heading: "Hvad kan SubReader?",
+        paragraphs: [
+          "SubReader læser de danske undertekster højt i dine høretelefoner, mens du ser en udenlandsk film eller serie. Du hører den originale lyd og den danske oplæsning på samme tid og kan bruge øjnene på filmen i stedet for teksten.",
+        ],
+        list: [
+          "Virker med Netflix, Viaplay, Disney+, HBO Max og DR TV",
+          "Gratis i mange danske biografer",
+          "I skolen med SubReader School på undervisningsfilm fra MitCFU og Filmcentralen",
+          "Flere stemmer at vælge imellem",
+        ],
+      },
+      {
+        heading: "Sådan virker det",
+        paragraphs: [
+          "Du henter SubReader på App Store eller Google Play og opretter en bruger. Derefter søger du filmen eller serien frem i appen og starter den på din streamingtjeneste.",
+          "Appen lytter med i et par sekunder og finder selv ud af, hvor langt du er i filmen. Så følger oplæsningen med automatisk – også hvis du spoler eller holder pause. Du kan slukke telefonens skærm og lægge den fra dig.",
+        ],
+      },
+      {
+        heading: "Til børn, unge og voksne",
+        paragraphs: [
+          "Det anslås, at 5-8 procent af befolkningen er ordblinde. For mange er undertekster det sværeste ved en udenlandsk film, fordi teksten forsvinder, før man har nået at læse den.",
+          "Med oplæste undertekster kan ordblinde børn se de samme film som klassekammeraterne, og voksne kan se de nyeste serier og tale med om dem bagefter – uden at nogen behøver at vide, at de bruger et hjælpemiddel.",
+        ],
+      },
+      {
+        heading: "Andre hjælpemidler til ordblinde",
+        paragraphs: [
+          "SubReader er ét værktøj blandt mange. Der findes også programmer, der læser tekst op på computeren, læselinealer og apps til skrivning. Nogle hjælpemidler støttes af kommuner og skoler, mens andre kan købes privat. En ordblindevejleder eller logopæd kan hjælpe med at finde de rigtige.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Hvad koster SubReader?",
+        a: "Oplæsning i biografen er gratis. Oplæsning på streamingtjenester kræver et SubReader Plus-abonnement, og nye brugere får altid en gratis prøveperiode uden binding.",
+      },
+      {
+        q: "Virker SubReader på både iPhone og Android?",
+        a: "Ja. SubReader kan hentes på App Store til iPhone og iPad og på Google Play til Android.",
+      },
+      {
+        q: "Kan skolen få SubReader?",
+        a: "Ja. Med SubReader School kan elever få underteksterne læst op på undervisningsfilm. Skolen kan kontakte Vitec MV, som står for licenser og opsætning.",
+      },
+    ],
+    related: ["film-for-ordblinde", "app-til-oplaesning-af-tekst", "oplaeste-undertekster"],
+  },
+  {
+    slug: "app-til-oplaesning-af-tekst",
+    title: "App til oplæsning af tekst – også gratis og til film",
+    seoTitle: "Gratis app til oplæsning af tekst",
+    description:
+      "Find en app til oplæsning af tekst: de gratis funktioner i din telefon til sms, mails og hjemmesider – og SubReader, der læser underteksterne på film højt.",
+    teaser: "De gratis oplæsningsfunktioner i telefonen – og hvordan du også får underteksterne på film læst højt.",
+    lead:
+      "Vil du have tekst læst højt på din telefon, er du måske tættere på målet, end du tror. Både iPhone og Android kan gratis læse tekst op. Men på én slags tekst kommer de til kort: underteksterne på film og serier. Her får du overblikket.",
+    sections: [
+      {
+        heading: "Gratis oplæsning, der allerede er i din telefon",
+        paragraphs: [
+          "Du behøver ikke altid hente en ny app. Telefonen kan læse den tekst op, du har foran dig – fx en sms, en mail, en hjemmeside eller en artikel.",
+        ],
+        list: [
+          "iPhone og iPad: Gå til Indstillinger › Tilgængelighed › Oplæst indhold, og slå Oplæs markering og Oplæs skærm til. Så kan du markere en tekst og vælge Oplæs, eller stryge ned fra toppen af skærmen med to fingre for at få hele skærmen læst op.",
+          "Android: Under Hjælpefunktioner i indstillingerne findes en oplæsningsfunktion (Select to Speak), hvor du trykker på den tekst, du vil have læst højt. Navnet kan variere lidt fra telefon til telefon.",
+          "Vælg dansk stemme: I begge systemer kan du vælge sprog og stemme, så teksten bliver læst op på dansk.",
+        ],
+      },
+      {
+        heading: "Hvorfor virker det ikke på film?",
+        paragraphs: [
+          "Telefonens oplæsning læser den tekst, der står på telefonens egen skærm. Når du ser en film på dit tv, står underteksterne på tv-skærmen – og de skifter hvert par sekunder. Derfor kan telefonens almindelige oplæsning ikke følge med i en film.",
+        ],
+      },
+      {
+        heading: "SubReader: oplæsning af undertekster på film og serier",
+        paragraphs: [
+          "SubReader er lavet til netop film og serier. Du starter filmen på dit tv eller i biografen, og SubReader læser de danske undertekster højt i dine høretelefoner – præcis når de bliver vist.",
+          "Appen lytter med i et par sekunder og finder selv ud af, hvor langt du er i filmen. Spoler du eller holder pause, følger oplæsningen med. Du hører både den originale lyd og den danske oplæsning.",
+        ],
+        list: [
+          "Virker med Netflix, Viaplay, Disney+, HBO Max og DR TV",
+          "Gratis i mange danske biografer",
+          "Flere danske stemmer at vælge imellem",
+          "Til iPhone, iPad og Android",
+        ],
+      },
+      {
+        heading: "Hvem har glæde af oplæsning?",
+        paragraphs: [
+          "Oplæsning hjælper alle, der har svært ved at nå at læse – fx ordblinde, svagsynede, ældre, børn der lige er begyndt at læse, og folk der er ved at lære dansk. Mange bruger det også bare, fordi det er mere afslappende at lytte end at læse.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Findes der en gratis app til oplæsning af tekst?",
+        a: "Ja. iPhone og Android har gratis oplæsning indbygget, som kan læse sms'er, mails og hjemmesider højt. Du skal bare slå den til i telefonens indstillinger under tilgængelighed eller hjælpefunktioner.",
+      },
+      {
+        q: "Kan en app læse undertekster op?",
+        a: "Ja. SubReader læser de danske undertekster højt, mens du ser film og serier på streamingtjenester eller i biografen. Oplæsning i biografen er gratis, og nye brugere kan prøve oplæsning på streaming gratis i en prøveperiode uden binding.",
+      },
+      {
+        q: "Kan oplæsningen være på dansk?",
+        a: "Ja. Både telefonens indbyggede oplæsning og SubReader kan læse op med danske stemmer.",
+      },
+    ],
+    related: ["app-til-ordblinde", "oplaeste-undertekster", "undertekster-svagsynede-aeldre"],
+  },
+  {
+    slug: "gratis-oplaesning-i-biografen",
+    title: "Gratis oplæste undertekster i biografen – til alle film",
+    seoTitle: "Gratis oplæste undertekster i biografen",
+    description:
+      "I biografer med SubReader er oplæsning af underteksterne altid gratis – til alle film. Appen er gratis, brugeren er gratis, og du skal ikke have abonnement.",
+    teaser: "I biografen er SubReader altid gratis: gratis app, gratis bruger og ingen abonnement – til alle film.",
+    lead:
+      "Mange tror, at oplæste undertekster koster noget. Men i biografen er det altid gratis. Du henter appen gratis, opretter en gratis bruger og får underteksterne læst op til alle film med danske undertekster – uden abonnement og uden at betale ekstra for billetten.",
+    sections: [
+      {
+        heading: "Hvad er gratis?",
+        paragraphs: [
+          "Det hele. Biografen står for SubReader-systemet i salen, så det koster ikke noget for dig som gæst.",
+        ],
+        list: [
+          "Appen er gratis at hente på App Store og Google Play",
+          "Det er gratis at oprette en bruger",
+          "Oplæsningen i biografen er gratis – hver gang og til alle film med danske undertekster",
+          "Du skal ikke have et abonnement, og billetten koster det samme",
+        ],
+      },
+      {
+        heading: "Sådan kommer du i gang",
+        paragraphs: [
+          "Det tager et par minutter, og du kan sagtens gøre det hjemmefra, inden du tager i biografen.",
+        ],
+        list: [
+          "Hent SubReader på App Store eller Google Play.",
+          "Opret en gratis bruger i appen.",
+          "Scan QR-koden ved salen med appen, når du kommer i biografen.",
+          "Sæt høretelefonerne i – så læser appen underteksterne op, helt i takt med filmen.",
+        ],
+      },
+      {
+        heading: "Til alle film – også de nye",
+        paragraphs: [
+          "Oplæsningen virker på alle film med danske undertekster i de sale, hvor biografen har SubReader. Det gælder både de store premierer, familiefilm og de smalle film. Du skal ikke vælge filmen på forhånd eller bestille noget – du scanner bare koden og ser filmen.",
+        ],
+      },
+      {
+        heading: "Hvem er det til?",
+        paragraphs: [
+          "Oplæste undertekster er til alle, der har svært ved at nå at læse underteksterne: ordblinde, svagsynede, ældre, børn der lige er begyndt at læse, og folk der er ved at lære dansk. Oplæsningen kommer kun i dine egne høretelefoner, så ingen andre i salen hører den.",
+        ],
+      },
+      {
+        heading: "Hvilke biografer har SubReader?",
+        paragraphs: [
+          "I appen finder du et kort over de biografer, der har SubReader. Er du i tvivl, så spørg i billetsalget. Har din lokale biograf det ikke endnu, så spørg dem – mange biografer har fået SubReader, fordi deres gæster har efterspurgt det.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Koster det noget at få underteksterne læst op i biografen?",
+        a: "Nej. Oplæsning i biografer med SubReader er altid gratis. Appen og brugeren er også gratis, og du skal ikke have abonnement.",
+      },
+      {
+        q: "Skal jeg betale ekstra for billetten?",
+        a: "Nej. Du køber en helt almindelig billet. Oplæsningen koster ikke noget ekstra.",
+      },
+      {
+        q: "Hvad skal jeg have med?",
+        a: "Din telefon eller iPad med SubReader-appen og et par høretelefoner. Telefonen skal have internet, men oplæsningen bruger meget lidt data.",
+      },
+      {
+        q: "Kan jeg også bruge SubReader derhjemme?",
+        a: "Ja. Derhjemme virker SubReader med Netflix, Viaplay, Disney+, HBO Max og DR TV. Det kræver et SubReader Plus-abonnement, og nye brugere kan prøve det gratis i en prøveperiode uden binding.",
+      },
+    ],
+    related: ["biograf-med-oplaeste-undertekster", "film-for-ordblinde", "app-til-oplaesning-af-tekst"],
   },
 ];
 

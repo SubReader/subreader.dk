@@ -26,6 +26,16 @@ const GuideIndex: React.FC = (): ReactElement => (
             Her finder du svar på, hvordan du får underteksterne læst op, og hvem det hjælper – derhjemme, i skolen og i
             biografen.
           </Lead>
+          <p>
+            Undertekster går ofte for hurtigt, hvis man er ordblind, ser dårligt, er ældre eller er et barn, der lige er
+            begyndt at læse. Guiderne forklarer, hvordan du slår danske undertekster til på tv og streamingtjenester som
+            Netflix, Viaplay, Disney+ og HBO Max, og hvordan du får dem læst højt med SubReader.
+          </p>
+          <p>
+            Oplæste undertekster betyder, at en stemme læser de danske undertekster op i dine høretelefoner, mens filmen
+            kører. Du beholder den originale lyd og kan bruge øjnene på billedet i stedet for teksten. Vælg en guide
+            herunder for at komme i gang.
+          </p>
           <Cards>
             {guides.map((g) => (
               <li key={g.slug}>

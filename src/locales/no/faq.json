@@ -52,7 +52,10 @@
       "p1": "Hvis du vil vide mere om SubReader School eller få opsat SubReader School på din skole kan du kontakte vores kollegaer hos Vitec MV, som styrer vores SubReader School licenser og support. De kan informere om priser og opsætning. Du kan kontakte dem på: <0>{{email}}</0> eller på telefon <2>{{phoneLink}}</2>.",
       "p2": "Ønsker du som forældre at dit barns skole tilbyder SubReader School og oplæsning af undertekster til undervisning og film, så kan du  bede en underviser eller ansvarlig på skolen om at kontakte os for at få mere info om hvordan de får adgang til SubReader.",
       "email": "salg.mv@vitecsoftware.com",
-      "phone": { "content": "+45 65 91 80 22", "link": "+4565918022" }
+      "phone": {
+        "content": "+45 65 91 80 22",
+        "link": "+4565918022"
+      }
     },
     "q2": {
       "title": "Skal eleven have et SubReader abonnement for at kunne bruge SubReader School?",
@@ -71,7 +74,10 @@
       "title": "Kræver det ekstraudstyr at bruge SubReader på skolen?",
       "p1": "Nej, det er nemt at integrere SubReader i skolen. Det eneste der skal bruges er et Google Chrome plugin, som kan downloades efter skolen har købt en licens. Hvis du vil have hjælp med opsætning af SubReader School kan du kontakte vores samarbejdspartner Vitec-MV på email: <0>{{email}}</0> eller telefon: <2>{{phoneLink}}</2>.",
       "email": "salg.mv@vitecsoftware.com",
-      "phone": { "content": "+45 65 91 80 22", "link": "+4565918022" }
+      "phone": {
+        "content": "+45 65 91 80 22",
+        "link": "+4565918022"
+      }
     }
   },
   "bio": {
@@ -166,5 +172,6 @@
         "2": ", under kontoopplysninger."
       }
     }
-  }
+  },
+  "title": "Ofte stilte spørsmål"
 }

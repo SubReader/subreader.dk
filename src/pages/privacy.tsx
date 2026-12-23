@@ -59,11 +59,11 @@ const Privacy: React.FC<WithTranslation> = ({ t, i18n }) => {
 
   return (
     <>
-      <SEO title={t("seoTitle")} />
+      <SEO title={t("seoTitle")} description={t("seoDescription")} />
       <Layout headerProps={{ altHeader: !paymentOnWebsite }}>
         <ContentContainer>
           <Article>
-            <Heading>{t("title")}</Heading>
+            <Heading as="h1">{t("title")}</Heading>
             <p>{t("p1")}</p>
             <ol>{}</ol>
             <h4>{t("4-2.heading")}</h4>

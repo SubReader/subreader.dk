@@ -49,7 +49,7 @@ const GuidePage: React.FC<Props> = ({ pageContext }): ReactElement | null => {
 
   return (
     <>
-      <SEO title={guide.title} description={guide.description} lang="da" />
+      <SEO title={guide.seoTitle || guide.title} titleTemplate="%s | SubReader" description={guide.description} lang="da" />
       <Helmet>
         <link rel="canonical" href={url} />
         <meta property="og:url" content={url} />
