@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import styled, { css } from "styled-components";
 import { useForm } from "react-hook-form";
-import emailjs from "@emailjs/browser";
 import { useTranslation } from "react-i18next";
 const Section = styled.section`
   padding: 5rem 1rem 200px;
@@ -95,21 +94,21 @@ const Contact: React.FC = () => {
     }>();
     const [loading, setLoading] = useState(false);
     const [emailSend, setEmailSend] = useState<boolean>(false);
+    const [sendFejl, setSendFejl] = useState<boolean>(false);
     const [preventSpam, setPreventSpam] = useState<boolean>(false);
     const onSubmit = async values => {
         setLoading(true);
+        setSendFejl(false);
         const expireStr = localStorage.getItem("preventSpam");
         if (!expireStr || (expireStr && parseInt(expireStr) < Date.now())) {
             try {
-                await emailjs.send(
-                    process.env.GATSBY_EMAIL_SERVICEID,
-                    "template_trrw2nh",
-                    values,
-                    {
-                        publicKey: process.env.GATSBY_EMAIL_PUBLIC_KEY,
-                    }
-                    // process.env.GATSBY_EMAIL_USER
-                );
+                // Netlify Forms (24/12-2026): EmailJS-login hos Simply virkede ikke, og fejl blev ikke vist.
+                const res = await fetch("/", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                    body: new URLSearchParams({ "form-name": "kontakt-biograf", ...values }).toString(),
+                });
+                if (!res.ok) throw new Error("Netlify Forms svarede " + res.status);
                 localStorage.setItem(
                     "preventSpam",
                     JSON.stringify(Date.now() + 600000)
@@ -117,6 +116,7 @@ const Contact: React.FC = () => {
                 setEmailSend(true);
             } catch (error) {
                 console.log(error);
+                setSendFejl(true);
             }
         } else {
             setPreventSpam(true);
@@ -127,7 +127,19 @@ const Contact: React.FC = () => {
     return (
         <Section>
             <Heading>{t("contact.heading")}</Heading>
-            <Form onSubmit={handleSubmit(onSubmit)}>
+            <Form
+                name="kontakt-biograf"
+                method="POST"
+                data-netlify="true"
+                netlify-honeypot="bot-field"
+                onSubmit={handleSubmit(onSubmit)}
+            >
+                <input type="hidden" name="form-name" value="kontakt-biograf" />
+                <p hidden>
+                    <label>
+                        Udfyld ikke dette felt: <input name="bot-field" />
+                    </label>
+                </p>
                 <Label>
                     {t("contact.name")}
                     <Input
@@ -199,6 +211,11 @@ const Contact: React.FC = () => {
                     <SuccessMsg>{t("contact.success")}</SuccessMsg>
                 )}
                 {preventSpam && <ErrorMsg>{t("contact.spam")}</ErrorMsg>}
+                {sendFejl && (
+                    <ErrorMsg role="alert">
+                        {t("contact.sendError", "Beskeden kunne ikke sendes. Skriv i stedet til kontakt@subreader.dk.")}
+                    </ErrorMsg>
+                )}
                 <SubmitButton css={loading && disabledButton}>
                     {t("contact.buttonText")}
                 </SubmitButton>

@@ -415,6 +415,171 @@ export const guides: Guide[] = [
     related: ["boern-og-undertekster", "streaming-med-danske-undertekster", "oplaeste-undertekster"],
   },
   {
+    slug: "undertekster-netflix",
+    title: "Undertekster på Netflix – slå dem til, gør dem større og få dem læst op",
+    seoTitle: "Undertekster på Netflix læst op",
+    description:
+      "Sådan slår du danske undertekster til på Netflix, gør teksten større og får underteksterne læst højt med SubReader – til ordblinde, børn og svagsynede.",
+    teaser: "Slå danske undertekster til på Netflix, gør dem større – og få dem læst højt.",
+    lead:
+      "Netflix har danske undertekster på langt de fleste udenlandske film og serier. Her kan du se, hvordan du slår dem til, hvordan du gør teksten lettere at læse, og hvordan du får den læst op, hvis den forsvinder for hurtigt.",
+    sections: [
+      {
+        heading: "Sådan slår du danske undertekster til på Netflix",
+        paragraphs: [
+          "Start filmen eller afsnittet, og åbn menuen for lyd og undertekster i afspilleren. Den ligner en lille taleboble. Vælg Dansk under Undertekster.",
+          "Netflix husker dit valg for den profil, du bruger, så næste afsnit normalt også starter med danske undertekster.",
+        ],
+        list: [
+          "På tv: Tryk op eller ned på fjernbetjeningen, mens filmen kører, og vælg taleboblen.",
+          "På computer: Før musen hen over billedet, og klik på taleboblen nederst til højre.",
+          "På telefon og tablet: Tryk på skærmen, og vælg Lyd og undertekster.",
+        ],
+      },
+      {
+        heading: "Gør underteksterne større og lettere at læse",
+        paragraphs: [
+          "Netflix lader dig ændre skriftstørrelse, farve og baggrund på underteksterne. Det gøres på netflix.com: Log ind, vælg din profil under Konto, og find Udseende af undertekster. Ændringen gælder for profilen på alle dine enheder.",
+          "En større skrift med mørk baggrund er lettere at læse for mange – men teksten står stadig kun på skærmen i få sekunder.",
+        ],
+      },
+      {
+        heading: "Hvorfor står der ingen danske undertekster?",
+        paragraphs: [
+          "Nogle titler har kun dansk tale, og så er der ingen undertekster. Andre har kun undertekster for hørehæmmede, som også beskriver lyde. Hvis Dansk slet ikke står på listen, har titlen ikke danske undertekster i Danmark.",
+        ],
+      },
+      {
+        heading: "Få underteksterne på Netflix læst op",
+        paragraphs: [
+          "Med SubReader bliver de danske undertekster læst højt i dine høretelefoner, mens filmen kører på Netflix. Du ser filmen på dit tv, din computer eller din tablet som normalt – SubReader er på din telefon eller iPad.",
+          "Du søger filmen frem i appen og starter den på Netflix. Appen lytter med i et par sekunder og finder selv ud af, hvor langt du er. Derefter følger oplæsningen med automatisk – også hvis du spoler eller holder pause.",
+          "Oplæsning på Netflix kræver et SubReader Plus-abonnement. Nye brugere får altid en gratis prøveperiode uden binding.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Skal SubReader installeres på mit tv?",
+        a: "Nej. SubReader skal kun være på din telefon eller iPad. Netflix ser du på den skærm, du plejer.",
+      },
+      {
+        q: "Kan andre i stuen høre oplæsningen?",
+        a: "Nej, ikke hvis du bruger høretelefoner. Så kan resten af familien se filmen med den originale lyd, mens du får teksten læst op.",
+      },
+      {
+        q: "Virker det også på serier?",
+        a: "Ja. Oplæsningen virker på både film og serier på Netflix, der har danske undertekster.",
+      },
+    ],
+    related: ["streaming-med-danske-undertekster", "film-for-ordblinde", "oplaeste-undertekster"],
+  },
+  {
+    slug: "undertekster-hbo-max",
+    title: "Undertekster på HBO Max – og sådan får du dem læst op",
+    seoTitle: "Undertekster på HBO Max læst op",
+    description:
+      "Sådan slår du danske undertekster til på HBO Max, ændrer udseendet og får underteksterne læst højt med SubReader, mens du ser.",
+    teaser: "Slå danske undertekster til på HBO Max – og få dem læst højt, mens du ser.",
+    lead:
+      "HBO Max har store serier og film, der næsten alle er på engelsk med danske undertekster. Her kan du se, hvordan du slår underteksterne til, og hvordan du får dem læst op, så du kan følge med uden at læse.",
+    sections: [
+      {
+        heading: "Sådan slår du danske undertekster til på HBO Max",
+        paragraphs: [
+          "Start filmen eller afsnittet, og åbn menuen for lyd og undertekster i afspilleren – det er ofte en taleboble eller et lille tekstikon. Vælg Dansk under Undertekster.",
+          "HBO Max husker normalt dit valg for profilen, så næste afsnit starter med de samme undertekster.",
+        ],
+        list: [
+          "På tv: Tryk op eller ned på fjernbetjeningen, mens filmen kører, og vælg ikonet for lyd og undertekster.",
+          "På computer: Før musen hen over billedet, og klik på ikonet nederst til højre.",
+          "På telefon og tablet: Tryk på skærmen, og vælg ikonet for lyd og undertekster.",
+        ],
+      },
+      {
+        heading: "Ændr størrelse og udseende",
+        paragraphs: [
+          "I menuen for undertekster kan du på de fleste enheder også ændre tekstens størrelse og baggrund. Det gør det lettere at læse – men tempoet er det samme, og i dialogtunge serier skifter teksten hurtigt.",
+        ],
+      },
+      {
+        heading: "Få underteksterne på HBO Max læst op",
+        paragraphs: [
+          "Med SubReader bliver de danske undertekster læst højt i dine høretelefoner, mens du ser HBO Max på dit tv, din computer eller din tablet. SubReader er på din telefon eller iPad.",
+          "Du søger titlen frem i appen og starter den på HBO Max. Appen lytter med i et par sekunder og finder selv ud af, hvor langt du er. Derefter følger oplæsningen med automatisk – også hvis du spoler eller holder pause.",
+          "Oplæsning på HBO Max kræver et SubReader Plus-abonnement. Nye brugere får altid en gratis prøveperiode uden binding.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Skal SubReader installeres på mit tv?",
+        a: "Nej. SubReader skal kun være på din telefon eller iPad. HBO Max ser du på den skærm, du plejer.",
+      },
+      {
+        q: "Virker oplæsningen på alle titler på HBO Max?",
+        a: "Oplæsningen virker på film og serier, der har danske undertekster. Har en titel kun dansk tale, er der ingen undertekster at læse op.",
+      },
+      {
+        q: "Kan jeg bruge det til lange serier?",
+        a: "Ja. SubReader følger med afsnit for afsnit, så du kan se hele sæsoner med oplæste undertekster.",
+      },
+    ],
+    related: ["streaming-med-danske-undertekster", "undertekster-svagsynede-aeldre", "oplaeste-undertekster"],
+  },
+  {
+    slug: "undertekster-viaplay",
+    title: "Undertekster på Viaplay – og sådan får du dem læst op",
+    seoTitle: "Undertekster på Viaplay læst op",
+    description:
+      "Sådan slår du danske undertekster til på Viaplay – også på film og serier fra TV3 – og får dem læst højt med SubReader, mens du ser.",
+    teaser: "Slå danske undertekster til på Viaplay – og få dem læst højt, mens du ser.",
+    lead:
+      "På Viaplay finder du film, serier og programmer fra TV3-kanalerne. De udenlandske titler har som regel danske undertekster. Her kan du se, hvordan du slår dem til, og hvordan du får dem læst op.",
+    sections: [
+      {
+        heading: "Sådan slår du danske undertekster til på Viaplay",
+        paragraphs: [
+          "Start filmen eller afsnittet, og åbn menuen for lyd og undertekster i afspilleren – den ligner ofte en taleboble. Vælg Dansk under Undertekster.",
+        ],
+        list: [
+          "På tv: Tryk på fjernbetjeningen, mens filmen kører, og vælg ikonet for lyd og undertekster.",
+          "På computer: Før musen hen over billedet, og klik på ikonet i afspilleren.",
+          "På telefon og tablet: Tryk på skærmen, og vælg ikonet for lyd og undertekster.",
+        ],
+      },
+      {
+        heading: "Film og serier fra TV3",
+        paragraphs: [
+          "Mange programmer, der sendes på TV3, kan også streames på Viaplay. Ser du dem på Viaplay, slår du underteksterne til i afspilleren på samme måde som ved film.",
+        ],
+      },
+      {
+        heading: "Få underteksterne på Viaplay læst op",
+        paragraphs: [
+          "Med SubReader bliver de danske undertekster læst højt i dine høretelefoner, mens filmen kører på Viaplay. Du ser filmen på dit tv, din computer eller din tablet som normalt – SubReader er på din telefon eller iPad.",
+          "Du søger filmen frem i appen og starter den på Viaplay. Appen lytter med i et par sekunder og finder selv ud af, hvor langt du er. Derefter følger oplæsningen med automatisk – også hvis du spoler eller holder pause.",
+          "Oplæsning på Viaplay kræver et SubReader Plus-abonnement. Nye brugere får altid en gratis prøveperiode uden binding.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Skal SubReader installeres på mit tv?",
+        a: "Nej. SubReader skal kun være på din telefon eller iPad. Viaplay ser du på den skærm, du plejer.",
+      },
+      {
+        q: "Virker det på livesport?",
+        a: "Nej. SubReader læser undertekster op på film og serier. Livesport og direkte programmer har ikke undertekster, appen kan følge.",
+      },
+      {
+        q: "Virker oplæsningen på alle film på Viaplay?",
+        a: "Oplæsningen virker på film og serier, der har danske undertekster. Har en titel kun dansk tale, er der ingen undertekster at læse op.",
+      },
+    ],
+    related: ["undertekster-paa-tv", "streaming-med-danske-undertekster", "oplaeste-undertekster"],
+  },
+  {
     slug: "undertekster-paa-tv",
     title: "Sådan får du undertekster på tv – TV3, Viaplay og streaming",
     seoTitle: "Undertekster på tv: TV3, Viaplay og streaming",
