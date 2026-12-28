@@ -52,10 +52,7 @@
       "p1": "Hvis du vil vide mere om SubReader School eller få opsat SubReader School på din skole kan du kontakte vores kollegaer hos Vitec MV, som styrer vores SubReader School licenser og support. De kan informere om priser og opsætning. Du kan kontakte dem på: <0>{{email}}</0> eller på telefon <2>{{phoneLink}}</2>.",
       "p2": "Ønsker du som forældre at dit barns skole tilbyder SubReader School og oplæsning af undertekster til undervisning og film, så kan du  bede en underviser eller ansvarlig på skolen om at kontakte os for at få mere info om hvordan de får adgang til SubReader.",
       "email": "salg.mv@vitecsoftware.com",
-      "phone": {
-        "content": "+45 65 91 80 22",
-        "link": "+4565918022"
-      }
+      "phone": { "content": "+45 65 91 80 22", "link": "+4565918022" }
     },
     "q2": {
       "title": "Skal eleven have et SubReader abonnement for at kunne bruge SubReader School?",
@@ -74,10 +71,7 @@
       "title": "Kræver det ekstraudstyr at bruge SubReader på skolen?",
       "p1": "Nej, det er nemt at integrere SubReader i skolen. Det eneste der skal bruges er et Google Chrome plugin, som kan downloades efter skolen har købt en licens. Hvis du vil have hjælp med opsætning af SubReader School kan du kontakte vores samarbejdspartner Vitec-MV på email: <0>{{email}}</0> eller telefon: <2>{{phoneLink}}</2>.",
       "email": "salg.mv@vitecsoftware.com",
-      "phone": {
-        "content": "+45 65 91 80 22",
-        "link": "+4565918022"
-      }
+      "phone": { "content": "+45 65 91 80 22", "link": "+4565918022" }
     }
   },
   "bio": {
@@ -131,8 +125,7 @@
     "q2": {
       "title": "Hva koster SubReader Plus?",
       "p1": "Et månedlig SubReader Plus-abonnement koster <strong>{{monthly}}/mnd</strong>. Det månedlige abonnementet blir trukket én gang i måneden. Et årlig abonnement koster kun <strong>{{yearly}}/året</strong> og du sparer dermed <strong>{{discount}}</strong>. Den årlige SubReader-prisen betales kun én gang om året. Du kan se de forskellige SubReader-prisene inne i appen og på hjemmesiden. Det er ingen bindingstid på SubReader-abonnement og du kan alltid oppsi dem.",
-      "p2": "Man får alltid en 14 dagers gratis prøveperiode når man oppretter en ny bruker hos SubReader. Prøveperioden er uten binding og man kan alltid oppsi den akkurat som med et abonnement.",
-      "trial-link": "Start din gratis prøveperiode her."
+      "p2": "Man får alltid en 14 dagers gratis prøveperiode når man oppretter en ny bruker hos SubReader. Prøveperioden er uten binding og man kan alltid oppsi den akkurat som med et abonnement."
     },
     "q3": {
       "title": "Hvordan får jeg et SubReader-abonnement?",
@@ -164,6 +157,12 @@
       "title": "Kan man få undertekstene opplest på flere forskjellige språk?",
       "p1": "Du kan få oppleste undertekster på de språkene som er tilgjengelige som undertekster på din streamingtjeneste. Det betyr at du kan skifte mellom forskjellige språk hvis den filmen eller serien du skal se har undertekster på forskjellige språk."
     },
+    "q11": {
+      "title": "Opplesningen stopper, eller det er ingen lyd – hva gjør jeg?",
+      "p1": "Prøv først å velge telefonens egen stemme. Åpne en film, trykk på “Les opp undertekster” og deretter på stemme-ikonet nederst. På iPhone heter telefonens egen stemme for eksempel “Sara”. På Android er det en stemme der navnet slutter på “-local”. Telefonens egen stemme fungerer også uten internett.",
+      "p2": "Hjelper ikke det, så sjekk at du har en stabil internettforbindelse, at du har nyeste versjon av appen, og på Android at batterioptimalisering er slått av for SubReader (Innstillinger → Apper → SubReader → Batteri).",
+      "p3": "Fungerer det fortsatt ikke, så skriv til oss på kontakt@subreader.no med telefonmodell, strømmetjeneste og tittel, så hjelper vi deg."
+    },
     "q10": {
       "title": "Hvordan kan jeg avslutte et abonnement?",
       "p": {
@@ -172,6 +171,5 @@
         "2": ", under kontoopplysninger."
       }
     }
-  },
-  "title": "Ofte stilte spørsmål"
+  }
 }
