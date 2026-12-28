@@ -52,10 +52,7 @@
       "p1": "Hvis du vil vide mere om SubReader School eller få opsat SubReader School på din skole kan du kontakte vores kollegaer hos Vitec MV, som styrer vores SubReader School licenser og support. De kan informere om priser og opsætning. Du kan kontakte dem på: <0>{{email}}</0> eller på telefon <2>{{phoneLink}}</2>.",
       "p2": "Ønsker du som forældre at dit barns skole tilbyder SubReader School og oplæsning af undertekster til undervisning og film, så kan du  bede en underviser eller ansvarlig på skolen om at kontakte os for at få mere info om hvordan de får adgang til SubReader.",
       "email": "salg.mv@vitecsoftware.com",
-      "phone": {
-        "content": "+45 65 91 80 22",
-        "link": "+4565918022"
-      }
+      "phone": { "content": "+45 65 91 80 22", "link": "+4565918022" }
     },
     "q2": {
       "title": "Skal eleven have et SubReader abonnement for at kunne bruge SubReader School?",
@@ -74,10 +71,7 @@
       "title": "Kræver det ekstraudstyr at bruge SubReader på skolen?",
       "p1": "Nej, det er nemt at integrere SubReader i skolen. Det eneste der skal bruges er et Google Chrome plugin, som kan downloades efter skolen har købt en licens. Hvis du vil have hjælp med opsætning af SubReader School kan du kontakte vores samarbejdspartner Vitec-MV på email: <0>{{email}}</0> eller telefon <2>{{phoneLink}}</2>.",
       "email": "salg.mv@vitecsoftware.com",
-      "phone": {
-        "content": "+45 65 91 80 22",
-        "link": "+4565918022"
-      }
+      "phone": { "content": "+45 65 91 80 22", "link": "+4565918022" }
     }
   },
   "bio": {
@@ -131,8 +125,7 @@
     "q2": {
       "title": "Hvad koster SubReader Plus?",
       "p1": "Et månedligt SubReader Plus abonnement koster <strong>{{monthly}}/md</strong>. Det månedlige abonnement bliver trukket én gang i måneden. Et årlig abonnement koster kun <strong>{{yearly}}/året</strong> og du sparer dermed <strong>{{discount}}</strong>. Den årlige SubReader pris betales kun én gang om året. Du kan se de forskellige SubReader priser inde i appen eller på hjemmesiden. Der er ingen binding på SubReader abonnementer og de kan altid opsiges.",
-      "p2": "Man får altid en 14 dage gratis prøveperiode når man opretter en ny bruger på SubReader. Prøveperioden er uden binding og kan ligesom sit abonnement altid opsiges.",
-      "trial-link": "Start din gratis prøveperiode her."
+      "p2": "Man får altid en 14 dage gratis prøveperiode når man opretter en ny bruger på SubReader. Prøveperioden er uden binding og kan ligesom sit abonnement altid opsiges."
     },
     "q3": {
       "title": "Hvordan får jeg et SubReader abonnement?",
@@ -164,6 +157,12 @@
       "title": "Kan man få underteksterne oplæst på flere forskellige sprog?",
       "p1": "Du kan få oplæste undertekster på de sprog, hvor der er undertekster tilgængelige på din streamingtjeneste. Det betyder at du kan skifte mellem forskellige sprog hvis din film eller serie har undertekster på forskellige sprog."
     },
+    "q11": {
+      "title": "Oplæsningen stopper, eller der er ingen lyd – hvad gør jeg?",
+      "p1": "Prøv først at vælge telefonens egen stemme. Åbn en film, tryk på “Oplæs undertekster” og derefter på stemme-ikonet nederst. På iPhone hedder telefonens egen stemme “Sara”. På Android er det en stemme, hvis navn slutter på “-local”. Telefonens egen stemme virker også uden internet.",
+      "p2": "Hjælper det ikke, så tjek at du har en stabil internetforbindelse, at du har den nyeste version af appen, og på Android at batterioptimering er slået fra for SubReader (Indstillinger → Apps → SubReader → Batteri).",
+      "p3": "Virker det stadig ikke, så skriv til os på kontakt@subreader.dk med telefonmodel, streamingtjeneste og titel, så hjælper vi dig."
+    },
     "q10": {
       "title": "Hvordan kan jeg afmelde?",
       "p": {
@@ -172,6 +171,5 @@
         "2": ", under ens konto oplysninger."
       }
     }
-  },
-  "title": "Ofte stillede spørgsmål"
+  }
 }

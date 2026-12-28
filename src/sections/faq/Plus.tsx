@@ -4,15 +4,6 @@ import FaqListItem from "../../components/FaqListItem";
 import { Trans, withTranslation, WithTranslation } from "react-i18next";
 import { AvailablePlans, Plan } from "../../typings/plan";
 import { formatDiscount } from "../../components/SubscriptionItem";
-import { Link } from "gatsby";
-import { analytics } from "../../analytics";
-
-const trackTrialLink = async (): Promise<void> => {
-  analytics.track("Lead", {
-    reason: "FAQ Price Trial Link",
-    planID: null,
-  });
-};
 const Heading = styled.h2`
   margin: 0;
   font-weight: 300;
@@ -64,17 +55,7 @@ const Plus: React.FC<Props> = ({
           i18nKey="plus.q2.p1"
           t={t}
         />
-        <p>
-          {t("plus.q2.p2")}
-          {paymentOnWebsite && (
-            <>
-              {" "}
-              <Link onClick={trackTrialLink} to="/subscription/monthly/">
-                {t("plus.q2.trial-link")}
-              </Link>
-            </>
-          )}
-        </p>
+        <p>{t("plus.q2.p2")}</p>
       </FaqListItem>
       {paymentOnWebsite && (
         <>
@@ -94,6 +75,11 @@ const Plus: React.FC<Props> = ({
       )}
       <FaqListItem title={t("plus.q6.title")}>
         <p>{t("plus.q6.p1")}</p>
+      </FaqListItem>
+      <FaqListItem title={t("plus.q11.title")}>
+        <p>{t("plus.q11.p1")}</p>
+        <p>{t("plus.q11.p2")}</p>
+        <p>{t("plus.q11.p3")}</p>
       </FaqListItem>
       <FaqListItem title={t("plus.q7.title")}>
         <p>{t("plus.q7.p1")}</p>
